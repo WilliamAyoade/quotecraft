@@ -1,0 +1,12 @@
+.venv/
+venv/
+/data/
+cache/
+__pycache__/
+.pytest_cache/
+results/equity_*.npz
+results/replay.html
+results/replay.png
+results/run.log
+.DS_Store
+.env
